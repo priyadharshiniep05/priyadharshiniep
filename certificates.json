@@ -1,0 +1,30 @@
+[
+  {
+    "name": "INNOVATHON HACKATHON",
+    "file": "HACK_INNOVATHON.jpg"
+  },
+  {
+    "name": "NULLPOINT HACKATHON",
+    "file": "HACK_NULLPOINT.jpg"
+  },
+  {
+    "name": "HACKZION HACKATHON",
+    "file": "HACK_HACKZION.jpg"
+  },
+  {
+    "name": "INTERNATIONAL CONFERENCE ON RECENT ENGINEERING AND TECHNOLOGY",
+    "file": "ICRET_Conference.jpg"
+  },
+  {
+    "name": "Introduction to Machine Learning",
+    "file": "nptel_MachineLearning.jpg"
+  },
+  {
+    "name": "The Joy of Computing using Python",
+    "file": "nptel_python.jpg"
+  },
+  {
+    "name": "Java Database Connectivity JDBC - Servlet and JSP",
+    "file": "Advanced_java.jpg"
+  }
+]
